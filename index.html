@@ -467,7 +467,7 @@ selectPane(readTarget(), Boolean(location.hash));
 window.addEventListener('load', () => {
     requestAnimationFrame(() => {
         const target = readTarget();
-        if (target?.matches('.map-task, .map-indicator, #reflection-map, #map-all')) selectPane(target, true);
+        if (target) selectPane(target, true);
     });
 }, { once:true });
 
